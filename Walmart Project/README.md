@@ -143,8 +143,10 @@ The model demonstrated strong forecasting performance during the holdout testing
 
 ## Project Files
 
-- **Jupyter Notebook:** Data cleaning, exploratory data analysis, statistical testing and forecasting.
-- **Business Report:** Detailed analytical findings, visualizations, business recommendations and limitations.
+- **Jupyter Notebook:** Data cleaning, preprocessing, exploratory data analysis (EDA), hypothesis testing, correlation analysis and time-series forecasting.
+- **SQL File:** Data validation, sales aggregation, record count verification and store performance ranking.
+- **Power BI Dashboard:** Interactive dashboards featuring sales KPIs, sales trends, store and department performance, store type comparisons and sales per square foot.
+- **Business Report:** Detailed analytical findings, visualizations, forecasting results, business recommendations and project limitations.
 
 ## Skills Demonstrated
 
