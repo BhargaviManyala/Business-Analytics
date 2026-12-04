@@ -247,4 +247,4 @@ This project demonstrates an end-to-end business intelligence approach using Pow
 By analyzing revenue performance, product categories, customer behavior, geographic markets, delivery efficiency and customer satisfaction, the project identifies opportunities to improve customer retention, optimize operational performance and support revenue growth through data-driven business decisions.
 
 
-sha256:46f58b10dc05a2af6b83a78612e861801f4490c63532dd0bba6b24c11d307c84
+
