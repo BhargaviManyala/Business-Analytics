@@ -214,7 +214,7 @@ These targets are proposed business objectives rather than achieved results.
 
 ## Project Files
 
-- **Power BI Dashboard (.pbix):** Interactive dashboards, data model, Power Query transformations, DAX measures and business performance visualizations.
+- **Power BI Dashboard (.pbix):** https://github.com/BhargaviManyala/Business-Analytics/releases/download/olist-v1.0/Bhargavi_Manyala_Olist_Power.BI_Capstone.pbix
 - **Business Analysis Report (.pdf):** Key business insights, operational challenges, commercial opportunities and actionable recommendations.
 - **Capstone Questions (.docx):** Project requirements covering data preparation, modeling, DAX, dashboard development and business storytelling.
 
